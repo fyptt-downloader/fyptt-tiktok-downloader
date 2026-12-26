@@ -4,7 +4,6 @@
 
 ## Tools
 
-- [TikTok Downloader](https://fyptt.co.uk/) — download public TikTok videos online.
 - [TikTok MP4 Downloader](https://fyptt.co.uk/tiktok-mp4/) — save a public TikTok video as an MP4 file.
 - [TikTok MP3 Downloader](https://fyptt.co.uk/tiktok-mp3/) — extract the audio from a public TikTok video as an MP3 file.
 - [TikTok Story Downloader](https://fyptt.co.uk/tiktok-story-downloader/) — download a public TikTok story before it expires.
@@ -12,7 +11,7 @@
 ## How to use
 
 1. Copy the link to a public TikTok video or story.
-2. Paste the link into the FYPTT tool you need — MP4, MP3 or Story — at [fyptt.co.uk](https://fyptt.co.uk/).
+2. Paste the link into the FYPTT tool you need — MP4, MP3 or Story.
 3. Start the download and save the file to your device.
 
 ## Features
@@ -31,7 +30,7 @@
 
 ## Contact
 
-For questions about FYPTT, contact [fyptt.co.uk@gmail.com](mailto:fyptt.co.uk@gmail.com) or visit [https://fyptt.co.uk/](https://fyptt.co.uk/).
+For questions about FYPTT, contact fyptt.co.uk@gmail.com.
 
 ## Disclaimer
 
